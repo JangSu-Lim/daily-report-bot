@@ -1,0 +1,13 @@
+.env
+*.log
+*.log.old
+logs/
+*.db
+__pycache__/
+*.bak
+node_modules/
+.venv/
+.report_state.json
+.report_summary.json
+.report_summary.json.log
+private_*.key
