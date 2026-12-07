@@ -232,3 +232,6 @@ pip install requests PyJWT
 ```
 
 Tkinter는 파이썬 기본 포함. `.env` 로딩은 표준 라이브러리만 사용한다.
+## 설계 노트
+
+설계 판단(결정 / 대안 / 선택과 이유 / 트레이드오프 / 검증 / 처음엔 몰랐던 것)은 [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) 에 정리했다. 변경 이력은 [CHANGELOG.md](CHANGELOG.md).
